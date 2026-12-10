@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com. sandeep.kakodiya"
+        applicationId = "com.sandeep.kakodiya"
         minSdk = 26
         targetSdk = 36
         versionCode =
